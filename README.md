@@ -1,47 +1,43 @@
-# Olá! 👋
+# Oi, eu sou o Christophe
 
-Sou estudante de Ciência da Computação e desenvolvedor
-Back-end em formação, com foco em Java e Spring Boot.
+Estudo Ciência da Computação na Universidade Veiga de Almeida e desenvolvo
+back-end, com foco em Java e Spring.
 
-Atualmente busco uma oportunidade de estágio em desenvolvimento
-Back-end, onde possa aplicar meus conhecimentos e continuar evoluindo.
+Fui estagiário de TI em uma empresa de sistemas ERP e PDV. Passei por
+implantação e QA, usei SQL com Firebird, escrevi scripts em Python para testar
+periféricos e converter bases de dados, e montei uma versão personalizada do
+Ubuntu Server para os caixas.
 
-## 🛠️ Tecnologias
+Hoje procuro uma vaga de desenvolvedor back-end Java júnior, no Rio de Janeiro
+ou em São Paulo.
 
-### Backend
-<p>
-  <img src="https://skillicons.dev/icons?i=java,spring,maven" />
-</p>
+## Tecnologias
 
-### Banco de Dados
-<p>
-  <img src="https://skillicons.dev/icons?i=postgresql" />
-</p>
+- **Linguagens:** Java, C#, C++, Python e SQL
+- **Frameworks e plataformas:** Spring e .NET
+- **Bancos de dados:** MySQL e Firebird
+- **Ambiente:** Docker e Linux
 
-### Ferramentas
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,linux" />
-</p>
+## Projetos
 
-## 🚀 Projetos
+**[payments-api](https://github.com/ChrisBrandao/payments-api)**<br>
+API de pagamentos Pix para uma loja de celulares, integrada a um gateway de
+teste. Usa Java, Spring Boot, PostgreSQL e Docker. O README explica as decisões
+que tomei e o que ainda falta.
 
-### 🎫 Ticket API
-API REST para gerenciamento de tickets desenvolvida com Java,
-Spring Boot e PostgreSQL.
+**[ticket-api](https://github.com/ChrisBrandao/ticket-api)**<br>
+API de chamados com filtros por status e prioridade, validação e tratamento de
+erros. Usa Java, Spring Boot e PostgreSQL.
 
-🔗 https://github.com/ChrisBrandao/ticket-api
+**[rotacerta-pedidos](https://github.com/ChrisBrandao/rotacerta-pedidos)**<br>
+Simulação de estágio em uma empresa fictícia, com IA no papel de tech lead: ela
+abre os tickets e revisa, eu investigo e corrijo. Uso para praticar leitura de
+código, regras de negócio e revisão.
 
-### 🔄 TicketsMovideskSync
-Integração com a API do Movidesk para consulta e processamento
-automatizado de tickets.
+**[TicketsMovideskSync](https://github.com/ChrisBrandao/TicketsMovideskSync)**<br>
+Integração com a API do Movidesk que consulta chamados, filtra por equipe e
+status, salva no banco e gera um arquivo TXT.
 
-🔗 https://github.com/ChrisBrandao/TicketsMovideskSync
+## Contato
 
-## 🎓 Formação
-
-**Ciência da Computação**  
-Universidade Veiga de Almeida
-
-## 📫 Contato
-
-[LinkedIn](www.linkedin.com/in/christophe-brandao)
+[LinkedIn](https://www.linkedin.com/in/christophe-brandao/)
