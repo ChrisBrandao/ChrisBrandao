@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260" role="img" aria-label="Christophe Brandão, desenvolvedor back-end Java">
+<rect x="1" y="1" width="998" height="258" rx="14" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+<g font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<text x="48" y="112" font-size="46" font-weight="700" fill="#f0f6fc">Christophe Brandão</text>
+<text x="48" y="154" font-size="24" fill="#f0883e" font-weight="600">Desenvolvedor back-end Java</text>
+<text x="48" y="190" font-size="19" fill="#9da7b3">Rio de Janeiro e São Paulo</text>
+</g>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17">
+<rect x="570" y="40" width="390" height="180" rx="10" fill="#0d1117" stroke="#30363d"/>
+<text x="594" y="80" fill="#79c0ff">GET <tspan fill="#f0f6fc">/christophe</tspan></text>
+<text x="594" y="108" fill="#3fb950">200 OK</text>
+<text x="594" y="142" fill="#9da7b3">"foco": <tspan fill="#f0f6fc">"Java e Spring"</tspan></text>
+<text x="594" y="168" fill="#9da7b3">"busca": <tspan fill="#f0f6fc">"vaga júnior"</tspan></text>
+<text x="594" y="194" fill="#9da7b3">"disponivel": <tspan fill="#f0883e">true</tspan></text>
+</g></svg>
